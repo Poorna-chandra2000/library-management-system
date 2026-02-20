@@ -138,7 +138,7 @@ This project is designed to demonstrate:
 
 ---
 
-## lass Diagram (UML)
+## class Diagram (UML)
 
 See class diagram section below.
 
